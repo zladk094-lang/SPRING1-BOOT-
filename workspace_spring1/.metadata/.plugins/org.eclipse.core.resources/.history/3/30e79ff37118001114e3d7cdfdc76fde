@@ -1,0 +1,28 @@
+package kr.or.ddit.notice.service;
+
+import org.springframework.beans.factory.annotation.Autowired;
+
+import kr.or.ddit.ServiceResult;
+
+import kr.or.ddit.vo.NoticeVO;
+
+public class NoticeServiceImpl implements INoticeService {
+	
+	@Autowired
+	private INoticeService mapper;
+
+	@Override
+	public ServiceResult insertNotice(NoticeVO noticeVO) {
+		ServiceResult result = null;
+		
+		int status = mapper.insertNotice(noticeVO);
+		if(status > 0) {		// 등록 성공
+			result = ServiceResult.OK;
+		}else {					// 등록 실패
+			result = ServiceResult.FAILED;
+		}
+		
+		return result;
+	}
+
+}

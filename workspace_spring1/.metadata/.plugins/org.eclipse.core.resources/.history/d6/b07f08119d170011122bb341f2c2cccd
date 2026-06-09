@@ -1,0 +1,12 @@
+package kr.or.ddit.free.service;
+
+import kr.or.ddit.ServiceResult;
+import kr.or.ddit.vo.FreeVO;
+
+public interface IFreeService {
+
+	FreeVO selectFree(int freeNo);
+
+	ServiceResult insertFree(FreeVO freeVO);
+
+}

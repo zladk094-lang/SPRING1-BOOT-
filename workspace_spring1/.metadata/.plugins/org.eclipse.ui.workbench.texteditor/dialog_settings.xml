@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="hasShownOverlayPopupBefore" value="true"/>
+	<section name="java.lang.Class">
+		<list key="findhistory">
+			<item value="incrementHit"/>
+			<item value="insertNotice"/>
+			<item value="noN"/>
+			<item value="noNo"/>
+			<item value="boar"/>
+			<item value="freeData"/>
+			<item value="frtt"/>
+			<item value="location.href = &quot;/free/list/do&quot;;"/>
+			<item value="form method=&quot;post&quot; action=&quot;/free/insert.do&quot;"/>
+			<item value="name=&quot;freeNo&quot;"/>
+			<item value="input type=&quot;hidden&quot; name=&quot;freeNo&quot; value=&quot;&quot;"/>
+			<item value="freeNo"/>
+			<item value="let content = CKEDITOR.instances.freeContent.getData();"/>
+			<item value="if($(this).val() == &quot;수정&quot;){&#x0A;    freeForm.attr(&quot;action&quot;, &quot;/free/update.do&quot;);&#x0A;}"/>
+			<item value="type=&quot;hidden&quot;"/>
+		</list>
+	</section>
+</section>

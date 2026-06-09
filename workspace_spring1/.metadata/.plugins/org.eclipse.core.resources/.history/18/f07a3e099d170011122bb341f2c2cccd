@@ -1,0 +1,28 @@
+package kr.or.ddit.free.web;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import kr.or.ddit.free.service.IFreeService;
+import kr.or.ddit.vo.BoardVO;
+import kr.or.ddit.vo.FreeVO;
+
+@Controller
+@RequestMapping("/free")
+public class FreeModifyController {
+	
+	@Autowired
+	private IFreeService freeService;
+	
+	@GetMapping("/updatefree.do")
+	public String freeUpdateForm(int freeNo, Model model) {
+		FreeVO freeVO = freeService.selectFree(freeNo);
+		model.addAttribute("free", freeVO);
+		model.addAttribute("status", "u");
+		return "free/form";
+	}
+	
+}

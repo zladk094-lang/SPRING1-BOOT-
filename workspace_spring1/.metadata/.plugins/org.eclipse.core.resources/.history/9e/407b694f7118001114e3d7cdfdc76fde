@@ -1,0 +1,20 @@
+package kr.or.ddit.notice.service;
+
+import org.springframework.beans.factory.annotation.Autowired;
+
+import kr.or.ddit.ServiceResult;
+import kr.or.ddit.board.mapper.IBoardMapper;
+import kr.or.ddit.vo.NoticeVO;
+
+public class NoticeServiceImpl implements INoticeService {
+	
+	@Autowired
+	private INoticeService mapper;
+
+	@Override
+	public ServiceResult insertNotice(NoticeVO noticeVO) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

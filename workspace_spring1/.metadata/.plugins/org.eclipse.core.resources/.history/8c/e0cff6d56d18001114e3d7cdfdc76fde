@@ -1,0 +1,12 @@
+package kr.or.ddit.notice.mapper;
+
+import org.apache.ibatis.annotations.Mapper;
+
+import kr.or.ddit.vo.NoticeVO;
+
+@Mapper
+public class INoticeMapper {
+
+	public int insertNotice(NoticeVO noticeVO);
+	
+}

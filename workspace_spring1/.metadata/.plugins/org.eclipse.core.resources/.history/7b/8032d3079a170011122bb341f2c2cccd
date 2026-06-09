@@ -1,0 +1,23 @@
+package kr.or.ddit.free.service;
+
+import kr.or.ddit.ServiceResult;
+
+import kr.or.ddit.vo.FreeVO;
+
+public class FreeServiceImpl implements IFreeService {
+
+	private IFreeMapper mapper;
+	
+	@Override
+	public FreeVO selectFree(int freeNo) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public ServiceResult insertFree(FreeVO freeVO) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

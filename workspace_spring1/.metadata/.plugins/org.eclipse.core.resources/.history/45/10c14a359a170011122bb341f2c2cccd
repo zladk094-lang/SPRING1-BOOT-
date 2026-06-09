@@ -1,0 +1,26 @@
+package kr.or.ddit.free.service;
+
+import org.springframework.beans.factory.annotation.Autowired;
+
+import kr.or.ddit.ServiceResult;
+import kr.or.ddit.free.mapper.IFreeMapper;
+import kr.or.ddit.vo.FreeVO;
+
+public class FreeServiceImpl implements IFreeService {
+
+	@Autowired
+	private IFreeMapper mapper;
+	
+	@Override
+	public FreeVO selectFree(int freeNo) {
+		mapper.incrementHit(freeNo);
+		return mapper.selectFree(freeNo);
+	}
+
+	@Override
+	public ServiceResult insertFree(FreeVO freeVO) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

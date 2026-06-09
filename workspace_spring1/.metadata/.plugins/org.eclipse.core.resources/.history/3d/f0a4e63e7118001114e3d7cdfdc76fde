@@ -1,0 +1,14 @@
+package kr.or.ddit.notice.service;
+
+import kr.or.ddit.ServiceResult;
+import kr.or.ddit.vo.NoticeVO;
+
+public class NoticeServiceImpl implements INoticeService {
+
+	@Override
+	public ServiceResult insertNotice(NoticeVO noticeVO) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

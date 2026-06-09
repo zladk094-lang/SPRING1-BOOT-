@@ -1,0 +1,38 @@
+package kr.or.ddit.free.web;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import kr.or.ddit.free.service.IFreeService;
+import kr.or.ddit.vo.FreeVO;
+
+@Controller
+@RequestMapping("/free")
+public class FreeRetrieveController {
+	
+	@Autowired
+	private IFreeService freeService;
+
+	public String freeList(Model model) {
+		pagingVO.setCurrentPage(currentPage);
+		int totalRecode = freeService.selectfreeCount(pagingVO);
+		pagingVO.setTotalRecode(totalRecode);
+		List<FreeVO> dataList = freeService.selectFreeList(pagingVO);
+		pagingVO.setDataList(dataList);
+		
+		model.addAttribute("pagingVO", pagingVO);
+		return "free/list";
+	}
+	
+	
+	// 자유 게시판 상세보기 요청
+	public String freeDetail(int freeNo, Model model) {
+		FreeVO freeVO = freeService.selectFree(freeNo);
+		model.addAttribute("free", FreeVO);
+		return "free/view";
+	}
+}

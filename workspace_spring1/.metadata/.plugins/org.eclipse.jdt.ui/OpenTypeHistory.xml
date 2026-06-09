@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<typeInfoHistroy>
+    <typeInfo handle="=SpringBootYse/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;kr.or.ddit.service{IBookService.java[IBookService" modifiers="513" timestamp="1772172994289"/>
+    <typeInfo handle="=FirstSpringBoot/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;kr.or.ddit.board.service{IBoardService.java[IBoardService" modifiers="513" timestamp="1772525935383"/>
+    <typeInfo handle="=FirstSpringBoot/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;kr.or.ddit.free.service{IFreeService.java[IFreeService" modifiers="513" timestamp="1772611226997"/>
+    <typeInfo handle="=FirstSpringBoot/C:\/Users\/PC-13\/.m2\/repository\/org\/apache\/tomcat\/embed\/tomcat-embed-core\/11.0.18\/tomcat-embed-core-11.0.18.jar=/maven.pomderived=/true=/=/maven.groupId=/org.apache.tomcat.embed=/=/maven.artifactId=/tomcat-embed-core=/=/maven.version=/11.0.18=/=/maven.scope=/compile=/=/maven.pomderived=/true=/&lt;org.apache.tomcat.util.http(WebdavIfHeader$IfHeaderInterface.class[IfHeaderInterface" modifiers="1546" timestamp="1772082766613"/>
+</typeInfoHistroy>

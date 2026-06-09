@@ -1,0 +1,20 @@
+package kr.or.ddit.notice.web;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import kr.or.ddit.notice.service.INoticeService;
+
+@Controller
+@RequestMapping("/notice")
+public class NoticeInsertController {
+	
+	@Autowired
+	private INoticeService noticeService;
+	
+	public String noticeList() {
+		return "notice/form";
+	}
+	
+}
